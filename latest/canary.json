@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "timestamp_utc": "2026-11-28T22:48:05.312542+00:00",
+    "timestamp_utc": "2026-11-29T03:45:36.345588+00:00",
     "schema_version": "1.0.0",
     "check_frequency_minutes": 30
   },
@@ -33,20 +33,21 @@
       "status": "OPERATIONAL",
       "severity": "none",
       "description": "All Systems Operational",
-      "active_incident_count": 0,
-      "incidents": []
+      "active_incident_count": 1,
+      "incidents": [
+        {
+          "name": "Incident with Actions",
+          "impact": "minor",
+          "status": "monitoring"
+        }
+      ]
     },
     "cloudflare": {
       "status": "OPERATIONAL",
       "severity": "minor",
       "description": "Partially Degraded Service",
-      "active_incident_count": 2,
+      "active_incident_count": 1,
       "incidents": [
-        {
-          "name": "Elevated error rates on subset of R2 requests",
-          "impact": "minor",
-          "status": "monitoring"
-        },
         {
           "name": "Changes to Cloudflare Workers are not producing Event Subscription events",
           "impact": "minor",
