@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "timestamp_utc": "2026-11-30T13:45:40.622079+00:00",
+    "timestamp_utc": "2026-12-01T04:43:51.227560+00:00",
     "schema_version": "1.0.0",
     "check_frequency_minutes": 30
   },
@@ -18,16 +18,10 @@
     },
     "anthropic": {
       "status": "OPERATIONAL",
-      "severity": "minor",
-      "description": "Partially Degraded Service",
-      "active_incident_count": 1,
-      "incidents": [
-        {
-          "name": "Claude for Microsoft 365 add-in missing for some users",
-          "impact": "major",
-          "status": "monitoring"
-        }
-      ]
+      "severity": "none",
+      "description": "All Systems Operational",
+      "active_incident_count": 0,
+      "incidents": []
     },
     "github_copilot": {
       "status": "OPERATIONAL",
