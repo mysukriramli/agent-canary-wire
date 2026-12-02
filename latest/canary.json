@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "timestamp_utc": "2026-12-01T23:15:09.089111+00:00",
+    "timestamp_utc": "2026-12-02T18:32:41.546846+00:00",
     "schema_version": "1.0.0",
     "check_frequency_minutes": 30
   },
@@ -24,11 +24,17 @@
       "incidents": []
     },
     "github_copilot": {
-      "status": "OPERATIONAL",
-      "severity": "none",
-      "description": "All Systems Operational",
-      "active_incident_count": 0,
-      "incidents": []
+      "status": "DEGRADED",
+      "severity": "major",
+      "description": "Partial System Outage",
+      "active_incident_count": 1,
+      "incidents": [
+        {
+          "name": "Incident with Webhooks and Actions",
+          "impact": "critical",
+          "status": "investigating"
+        }
+      ]
     },
     "cloudflare": {
       "status": "OPERATIONAL",

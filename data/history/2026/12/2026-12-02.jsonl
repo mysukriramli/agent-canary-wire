@@ -1,0 +1,1 @@
+{"timestamp_utc": "2026-12-02T18:32:41.546846+00:00", "recommended_route": "openai", "openai": "OPERATIONAL", "anthropic": "OPERATIONAL", "github": "DEGRADED", "cloudflare": "OPERATIONAL", "huggingface": "OPERATIONAL"}
