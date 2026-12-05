@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "timestamp_utc": "2026-12-04T19:27:57.832982+00:00",
+    "timestamp_utc": "2026-12-05T02:06:01.056888+00:00",
     "schema_version": "1.0.0",
     "check_frequency_minutes": 30
   },
@@ -11,14 +11,19 @@
   "providers": {
     "openai": {
       "status": "OPERATIONAL",
-      "severity": "none",
-      "description": "All Systems Operational",
-      "active_incident_count": 1,
+      "severity": "minor",
+      "description": "Partial System Degradation",
+      "active_incident_count": 2,
       "incidents": [
+        {
+          "name": "Elevated error rates in the Agents API",
+          "impact": "minor",
+          "status": "monitoring"
+        },
         {
           "name": "Intermittent errors starting and resuming Codex Cloud tasks",
           "impact": "none",
-          "status": "investigating"
+          "status": "monitoring"
         }
       ]
     },
@@ -40,13 +45,8 @@
       "status": "OPERATIONAL",
       "severity": "minor",
       "description": "Partially Degraded Service",
-      "active_incident_count": 2,
+      "active_incident_count": 1,
       "incidents": [
-        {
-          "name": "Elevated R2 latency for North America region",
-          "impact": "minor",
-          "status": "monitoring"
-        },
         {
           "name": "Changes to Cloudflare Workers are not producing Event Subscription events",
           "impact": "minor",
