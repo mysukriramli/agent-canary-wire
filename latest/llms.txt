@@ -1,4 +1,4 @@
-# AI Provider Canary Status (2026-12-06T09:29:45.232257+00:00)
+# AI Provider Canary Status (2026-12-06T18:17:49.986294+00:00)
 > Recommended Gateway: `OPENAI`
 
 **Directive:** All primary foundation gateways operational. Route traffic normally.
