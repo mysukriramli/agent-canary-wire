@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "timestamp_utc": "2026-12-05T19:16:41.654725+00:00",
+    "timestamp_utc": "2026-12-06T01:16:30.164908+00:00",
     "schema_version": "1.0.0",
     "check_frequency_minutes": 30
   },
@@ -16,7 +16,7 @@
       "active_incident_count": 2,
       "incidents": [
         {
-          "name": "Elevated error rates in the Agents API",
+          "name": "Elevated errors in ChatGPT conversations",
           "impact": "minor",
           "status": "monitoring"
         },
