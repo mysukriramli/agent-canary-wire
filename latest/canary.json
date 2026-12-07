@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "timestamp_utc": "2026-12-07T09:01:56.193178+00:00",
+    "timestamp_utc": "2026-12-07T22:54:50.374905+00:00",
     "schema_version": "1.0.0",
     "check_frequency_minutes": 30
   },
@@ -13,19 +13,8 @@
       "status": "OPERATIONAL",
       "severity": "none",
       "description": "All Systems Operational",
-      "active_incident_count": 2,
-      "incidents": [
-        {
-          "name": "Elevated errors with ChatGPT conversations",
-          "impact": "minor",
-          "status": "monitoring"
-        },
-        {
-          "name": "Intermittent errors starting and resuming Codex Cloud tasks",
-          "impact": "none",
-          "status": "monitoring"
-        }
-      ]
+      "active_incident_count": 0,
+      "incidents": []
     },
     "anthropic": {
       "status": "OPERATIONAL",
