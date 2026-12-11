@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "timestamp_utc": "2026-12-10T09:42:34.086547+00:00",
+    "timestamp_utc": "2026-12-11T02:55:50.599729+00:00",
     "schema_version": "1.0.0",
     "check_frequency_minutes": 30
   },
@@ -11,16 +11,10 @@
   "providers": {
     "openai": {
       "status": "OPERATIONAL",
-      "severity": "minor",
-      "description": "Partial System Degradation",
-      "active_incident_count": 1,
-      "incidents": [
-        {
-          "name": "Elevated errors with ChatGPT web conversations, Dots chatrooms and ChatGPT Work",
-          "impact": "minor",
-          "status": "investigating"
-        }
-      ]
+      "severity": "none",
+      "description": "All Systems Operational",
+      "active_incident_count": 0,
+      "incidents": []
     },
     "anthropic": {
       "status": "OPERATIONAL",
