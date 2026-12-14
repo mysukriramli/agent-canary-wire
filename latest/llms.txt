@@ -1,9 +1,9 @@
-# AI Provider Canary Status (2026-12-13T16:42:00.537315+00:00)
+# AI Provider Canary Status (2026-12-14T06:48:07.746906+00:00)
 > Recommended Gateway: `OPENAI`
 
 **Directive:** All primary foundation gateways operational. Route traffic normally.
 
-- OpenAI: OPERATIONAL (All Systems Operational)
+- OpenAI: OPERATIONAL (Partial System Degradation)
 - Anthropic: OPERATIONAL (All Systems Operational)
 - GitHub: OPERATIONAL (All Systems Operational)
 - Cloudflare: OPERATIONAL (Partially Degraded Service)
