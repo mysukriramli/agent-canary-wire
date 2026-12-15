@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "timestamp_utc": "2026-12-15T03:40:41.199583+00:00",
+    "timestamp_utc": "2026-12-15T23:52:48.099864+00:00",
     "schema_version": "1.0.0",
     "check_frequency_minutes": 30
   },
@@ -13,8 +13,13 @@
       "status": "OPERATIONAL",
       "severity": "minor",
       "description": "Partial System Degradation",
-      "active_incident_count": 1,
+      "active_incident_count": 2,
       "incidents": [
+        {
+          "name": "Some private plugin skills may not load in ChatGPT",
+          "impact": "minor",
+          "status": "identified"
+        },
         {
           "name": "Delays opening and sharing files in ChatGPT",
           "impact": "minor",
