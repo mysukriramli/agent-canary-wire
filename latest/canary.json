@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "timestamp_utc": "2026-12-14T06:48:07.746906+00:00",
+    "timestamp_utc": "2026-12-15T03:40:41.199583+00:00",
     "schema_version": "1.0.0",
     "check_frequency_minutes": 30
   },
@@ -16,7 +16,7 @@
       "active_incident_count": 1,
       "incidents": [
         {
-          "name": "Elevated error rates in ChatGPT, Codex",
+          "name": "Delays opening and sharing files in ChatGPT",
           "impact": "minor",
           "status": "monitoring"
         }
