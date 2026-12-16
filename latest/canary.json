@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "timestamp_utc": "2026-12-16T11:45:32.134910+00:00",
+    "timestamp_utc": "2026-12-16T21:06:23.908940+00:00",
     "schema_version": "1.0.0",
     "check_frequency_minutes": 30
   },
@@ -27,8 +27,14 @@
       "status": "OPERATIONAL",
       "severity": "none",
       "description": "All Systems Operational",
-      "active_incident_count": 0,
-      "incidents": []
+      "active_incident_count": 1,
+      "incidents": [
+        {
+          "name": "Disruption with some GitHub services due to Docker outage",
+          "impact": "minor",
+          "status": "investigating"
+        }
+      ]
     },
     "cloudflare": {
       "status": "OPERATIONAL",
