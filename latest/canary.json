@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "timestamp_utc": "2026-12-17T15:24:19.285419+00:00",
+    "timestamp_utc": "2026-12-17T19:59:54.831257+00:00",
     "schema_version": "1.0.0",
     "check_frequency_minutes": 30
   },
@@ -34,17 +34,17 @@
       "status": "OPERATIONAL",
       "severity": "minor",
       "description": "Partially Degraded Service",
-      "active_incident_count": 2,
+      "active_incident_count": 3,
       "incidents": [
+        {
+          "name": "Increased HTTP Response Times",
+          "impact": "minor",
+          "status": "investigating"
+        },
         {
           "name": "Network Performance Issues in Asia Pacific",
           "impact": "minor",
           "status": "monitoring"
-        },
-        {
-          "name": "Changes to Cloudflare Workers are not producing Event Subscription events",
-          "impact": "minor",
-          "status": "identified"
         }
       ]
     },
