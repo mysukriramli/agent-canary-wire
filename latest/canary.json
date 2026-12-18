@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "timestamp_utc": "2026-12-18T09:39:45.822656+00:00",
+    "timestamp_utc": "2026-12-18T15:57:33.905570+00:00",
     "schema_version": "1.0.0",
     "check_frequency_minutes": 30
   },
@@ -13,21 +13,21 @@
       "status": "OPERATIONAL",
       "severity": "none",
       "description": "All Systems Operational",
-      "active_incident_count": 1,
-      "incidents": [
-        {
-          "name": "Issue creating new support requests",
-          "impact": "none",
-          "status": "monitoring"
-        }
-      ]
+      "active_incident_count": 0,
+      "incidents": []
     },
     "anthropic": {
       "status": "OPERATIONAL",
       "severity": "none",
       "description": "All Systems Operational",
-      "active_incident_count": 0,
-      "incidents": []
+      "active_incident_count": 1,
+      "incidents": [
+        {
+          "name": "Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2",
+          "impact": "major",
+          "status": "monitoring"
+        }
+      ]
     },
     "github_copilot": {
       "status": "OPERATIONAL",
