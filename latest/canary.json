@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "timestamp_utc": "2026-12-18T15:57:33.905570+00:00",
+    "timestamp_utc": "2026-12-18T20:32:45.120547+00:00",
     "schema_version": "1.0.0",
     "check_frequency_minutes": 30
   },
@@ -11,23 +11,28 @@
   "providers": {
     "openai": {
       "status": "OPERATIONAL",
-      "severity": "none",
-      "description": "All Systems Operational",
-      "active_incident_count": 0,
-      "incidents": []
+      "severity": "minor",
+      "description": "Partial System Degradation",
+      "active_incident_count": 2,
+      "incidents": [
+        {
+          "name": "Issues with Codex reviews, ChatGPT Automations, and API webhooks",
+          "impact": "minor",
+          "status": "monitoring"
+        },
+        {
+          "name": "Elevated errors across ChatGPT plans (Plus, Pro, Business, Team)",
+          "impact": "minor",
+          "status": "investigating"
+        }
+      ]
     },
     "anthropic": {
       "status": "OPERATIONAL",
       "severity": "none",
       "description": "All Systems Operational",
-      "active_incident_count": 1,
-      "incidents": [
-        {
-          "name": "Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2",
-          "impact": "major",
-          "status": "monitoring"
-        }
-      ]
+      "active_incident_count": 0,
+      "incidents": []
     },
     "github_copilot": {
       "status": "OPERATIONAL",
@@ -40,7 +45,7 @@
       "status": "OPERATIONAL",
       "severity": "minor",
       "description": "Partially Degraded Service",
-      "active_incident_count": 3,
+      "active_incident_count": 2,
       "incidents": [
         {
           "name": "Incorrect geo location for some Cloudflare WARP users",
@@ -48,7 +53,7 @@
           "status": "investigating"
         },
         {
-          "name": "Increased HTTP Response Times",
+          "name": "Changes to Cloudflare Workers are not producing Event Subscription events",
           "impact": "minor",
           "status": "identified"
         }
