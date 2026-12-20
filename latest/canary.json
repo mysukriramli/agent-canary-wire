@@ -1,26 +1,20 @@
 {
   "metadata": {
-    "timestamp_utc": "2026-12-20T01:56:35.849169+00:00",
+    "timestamp_utc": "2026-12-20T08:13:36.576472+00:00",
     "schema_version": "1.0.0",
     "check_frequency_minutes": 30
   },
   "routing_directive": {
-    "recommended_primary_llm": "anthropic",
-    "action": "FAILOVER ACTIVE: OpenAI is degraded/unreachable. Divert calls to Anthropic Claude."
+    "recommended_primary_llm": "openai",
+    "action": "All primary foundation gateways operational. Route traffic normally."
   },
   "providers": {
     "openai": {
-      "status": "DEGRADED",
-      "severity": "major",
-      "description": "Partial System Outage",
-      "active_incident_count": 1,
-      "incidents": [
-        {
-          "name": "Elevated errors and latency across several APIs",
-          "impact": "major",
-          "status": "monitoring"
-        }
-      ]
+      "status": "OPERATIONAL",
+      "severity": "none",
+      "description": "All Systems Operational",
+      "active_incident_count": 0,
+      "incidents": []
     },
     "anthropic": {
       "status": "OPERATIONAL",
@@ -51,7 +45,7 @@
         {
           "name": "Network Performance Issues in S\u00e3o Paulo, Brazil",
           "impact": "minor",
-          "status": "identified"
+          "status": "monitoring"
         },
         {
           "name": "Incorrect geo location for some Cloudflare WARP users",
