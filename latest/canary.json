@@ -1,20 +1,26 @@
 {
   "metadata": {
-    "timestamp_utc": "2026-12-19T23:03:54.132252+00:00",
+    "timestamp_utc": "2026-12-20T01:56:35.849169+00:00",
     "schema_version": "1.0.0",
     "check_frequency_minutes": 30
   },
   "routing_directive": {
-    "recommended_primary_llm": "openai",
-    "action": "All primary foundation gateways operational. Route traffic normally."
+    "recommended_primary_llm": "anthropic",
+    "action": "FAILOVER ACTIVE: OpenAI is degraded/unreachable. Divert calls to Anthropic Claude."
   },
   "providers": {
     "openai": {
-      "status": "OPERATIONAL",
-      "severity": "none",
-      "description": "All Systems Operational",
-      "active_incident_count": 0,
-      "incidents": []
+      "status": "DEGRADED",
+      "severity": "major",
+      "description": "Partial System Outage",
+      "active_incident_count": 1,
+      "incidents": [
+        {
+          "name": "Elevated errors and latency across several APIs",
+          "impact": "major",
+          "status": "monitoring"
+        }
+      ]
     },
     "anthropic": {
       "status": "OPERATIONAL",
