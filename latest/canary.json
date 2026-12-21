@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "timestamp_utc": "2026-12-21T07:55:43.674785+00:00",
+    "timestamp_utc": "2026-12-21T17:56:16.729354+00:00",
     "schema_version": "1.0.0",
     "check_frequency_minutes": 30
   },
@@ -18,16 +18,10 @@
     },
     "anthropic": {
       "status": "OPERATIONAL",
-      "severity": "minor",
-      "description": "Partially Degraded Service",
-      "active_incident_count": 1,
-      "incidents": [
-        {
-          "name": "Some users unable to sign in with Apple on the Claude iOS app",
-          "impact": "minor",
-          "status": "investigating"
-        }
-      ]
+      "severity": "none",
+      "description": "All Systems Operational",
+      "active_incident_count": 0,
+      "incidents": []
     },
     "github_copilot": {
       "status": "OPERATIONAL",
@@ -40,17 +34,17 @@
       "status": "OPERATIONAL",
       "severity": "minor",
       "description": "Partially Degraded Service",
-      "active_incident_count": 2,
+      "active_incident_count": 3,
       "incidents": [
+        {
+          "name": "Increased HTTP Errors in Amsterdam",
+          "impact": "minor",
+          "status": "monitoring"
+        },
         {
           "name": "Incorrect geo location for some Cloudflare WARP users",
           "impact": "minor",
           "status": "investigating"
-        },
-        {
-          "name": "Changes to Cloudflare Workers are not producing Event Subscription events",
-          "impact": "minor",
-          "status": "identified"
         }
       ]
     },
