@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "timestamp_utc": "2026-12-30T03:46:16.112019+00:00",
+    "timestamp_utc": "2026-12-30T11:55:04.629382+00:00",
     "schema_version": "1.0.0",
     "check_frequency_minutes": 30
   },
@@ -34,17 +34,17 @@
       "status": "OPERATIONAL",
       "severity": "minor",
       "description": "Partially Degraded Service",
-      "active_incident_count": 2,
+      "active_incident_count": 3,
       "incidents": [
+        {
+          "name": "Network Interconnect issues in Phoenix",
+          "impact": "minor",
+          "status": "identified"
+        },
         {
           "name": "Incorrect geo location for some Cloudflare WARP users",
           "impact": "minor",
           "status": "investigating"
-        },
-        {
-          "name": "Changes to Cloudflare Workers are not producing Event Subscription events",
-          "impact": "minor",
-          "status": "identified"
         }
       ]
     },
