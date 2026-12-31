@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "timestamp_utc": "2026-12-31T15:46:47.963436+00:00",
+    "timestamp_utc": "2026-12-31T21:52:55.713405+00:00",
     "schema_version": "1.0.0",
     "check_frequency_minutes": 30
   },
@@ -18,10 +18,16 @@
     },
     "anthropic": {
       "status": "OPERATIONAL",
-      "severity": "none",
-      "description": "All Systems Operational",
-      "active_incident_count": 0,
-      "incidents": []
+      "severity": "minor",
+      "description": "Partially Degraded Service",
+      "active_incident_count": 1,
+      "incidents": [
+        {
+          "name": "Some purchases in the Claude iOS app failed or were delayed",
+          "impact": "minor",
+          "status": "monitoring"
+        }
+      ]
     },
     "github_copilot": {
       "status": "OPERATIONAL",
