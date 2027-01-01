@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "timestamp_utc": "2027-01-01T11:09:26.408334+00:00",
+    "timestamp_utc": "2027-01-01T18:52:56.942100+00:00",
     "schema_version": "1.0.0",
     "check_frequency_minutes": 30
   },
@@ -34,8 +34,13 @@
       "status": "OPERATIONAL",
       "severity": "minor",
       "description": "Partially Degraded Service",
-      "active_incident_count": 1,
+      "active_incident_count": 2,
       "incidents": [
+        {
+          "name": "Elevated R2 Latency",
+          "impact": "minor",
+          "status": "investigating"
+        },
         {
           "name": "Incorrect geo location for some Cloudflare WARP users",
           "impact": "minor",
